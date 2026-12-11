@@ -28,7 +28,7 @@ a{color:inherit}
 h1,h2,h3{font-family:"Lora",Georgia,serif;font-weight:600;color:var(--sage-d);line-height:1.12;text-wrap:balance}
 .wrap{max-width:1120px;margin:0 auto;padding:0 18px}
 section{position:relative}
-.kicker{font-size:11px;letter-spacing:.16em;font-weight:700;color:var(--sage);text-transform:uppercase}
+.kicker{display:inline-block;font-size:13px;letter-spacing:.06em;font-weight:600;color:var(--sage-d);text-transform:none;border:1.5px solid var(--sage);border-radius:999px;padding:6px 14px;background:rgba(255,255,255,.55)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 20px;border-radius:16px;font-weight:600;font-size:14.5px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
 .btn.main{background:var(--orange);color:#fff;box-shadow:0 8px 18px rgba(224,137,60,.33)}
 .btn.ghost{background:#fff;color:var(--sage-d);border:1.5px solid #dcd2bf}
@@ -71,7 +71,7 @@ header.top img{width:46px;height:47px;border-radius:11px;mix-blend-mode:multiply
 
 /* ---------- chooser ---------- */
 .chooser{margin:22px 0 0;background:var(--paper);border-radius:24px;padding:16px 14px 14px;box-shadow:0 12px 32px rgba(90,70,35,.12);scroll-margin-top:12px}
-.chooser .q{font-family:"Lora",serif;font-weight:600;font-size:20px;line-height:1.2}
+.chooser .q{font-family:"Lora",serif;font-weight:600;font-size:20px;line-height:1.25}
 .chooser .hint{font-size:12px;color:var(--muted);margin-top:3px}
 .steps{display:flex;gap:5px;margin:12px 0 2px}
 .steps i{flex:1;height:5px;border-radius:3px;background:#eadfcc;transition:background .4s}
@@ -107,12 +107,12 @@ header.top img{width:46px;height:47px;border-radius:11px;mix-blend-mode:multiply
 
 /* ---------- generic blocks ---------- */
 .block{padding:46px 0 0}
-.block h2{font-size:27px;margin-top:6px}
+.block h2{font-size:23px;margin-top:12px;line-height:1.2}
 .block h2 .u{position:relative;display:inline-block}
 .block h2 .u svg{position:absolute;left:-3px;bottom:-6px;width:calc(100% + 6px);height:10px;overflow:visible}
 .block h2 .u path{stroke-dasharray:240;stroke-dashoffset:240;transition:stroke-dashoffset .9s ease}
 .block.seen h2 .u path{stroke-dashoffset:0}
-.lead{color:var(--muted);font-size:14.5px;margin-top:8px;max-width:560px}
+.lead{color:var(--muted);font-size:14.5px;line-height:1.6;margin-top:8px;max-width:560px}
 
 .how{display:grid;gap:12px;margin-top:18px;counter-reset:s}
 .how li{list-style:none;display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;background:var(--paper);border-radius:18px;padding:14px}
@@ -122,7 +122,7 @@ header.top img{width:46px;height:47px;border-radius:11px;mix-blend-mode:multiply
 .group{margin-top:16px;border-radius:24px;overflow:hidden;background:linear-gradient(140deg,#fde9cf,#f8d7c4);display:grid;grid-template-columns:1fr;position:relative}
 .group .gt{padding:18px 16px}
 .group .tag{display:inline-block;background:#fff;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:700;color:var(--orange-d)}
-.group h3{font-size:26px;margin-top:8px;color:#2f4a6a}
+.group h3{font-size:21px;margin-top:10px;color:#2f4a6a}
 .group p{font-size:13.5px;color:#5b4a35;margin-top:6px}
 .group ul{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .group li{list-style:none;background:rgba(255,255,255,.7);border-radius:999px;padding:5px 10px;font-size:12px}
@@ -150,17 +150,18 @@ header.top img{width:46px;height:47px;border-radius:11px;mix-blend-mode:multiply
 .about .ph .badge span{font-size:11px;color:var(--muted)}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .fact{background:var(--paper);border-radius:18px;padding:13px}
-.fact b{display:block;font-family:"Lora",serif;font-size:21px;color:var(--sage-d);line-height:1.1}
-.fact span{font-size:12.5px;color:var(--muted)}
-.motto{font-family:"Lora",serif;font-style:italic;font-size:19px;color:var(--orange-d);margin-top:4px}
+.fact b{display:block;font-family:"Lora",serif;font-size:18px;color:var(--sage-d);line-height:1.1}
+.fact span{display:block;font-size:12.5px;line-height:1.4;color:var(--muted);margin-top:3px}
+.motto{font-family:"Lora",serif;font-style:italic;font-size:17px;color:var(--orange-d);margin-top:14px}
 .works{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .works li{list-style:none;background:var(--sage-l);border-radius:999px;padding:6px 11px;font-size:12.5px}
 
 /* quotes */
-.quote{margin:40px 0 0;padding:26px 20px 22px;border-radius:26px;background:var(--paper);position:relative;overflow:hidden}
-.quote::before{content:"“";position:absolute;left:12px;top:-28px;font-family:"Lora",serif;font-size:140px;color:var(--peach);line-height:1}
-.quote p{position:relative;font-family:"Lora",serif;font-style:italic;font-size:21px;line-height:1.4;color:var(--sage-d)}
-.quote cite{display:block;margin-top:10px;font-style:normal;font-size:13px;color:var(--muted);font-weight:600}
+.quote{margin:40px 0 0;padding:22px 20px 20px;border-radius:24px;background:var(--paper);position:relative;border-left:4px solid var(--peach)}
+.quote::before{content:"";display:block;width:30px;height:24px;margin-bottom:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 24'%3E%3Cpath fill='%23e0893c' opacity='.55' d='M0 24V14C0 6 4 1.5 12 0l1.5 3.5C9 5 7 8 7 11h5v13zm17 0V14c0-8 4-12.5 12-14l1.5 3.5C26 5 24 8 24 11h5v13z'/%3E%3C/svg%3E") no-repeat}
+.quote p{position:relative;font-family:"Lora",serif;font-style:italic;font-size:18px;line-height:1.5;color:var(--sage-d)}
+.quote cite{display:block;margin-top:12px;font-style:normal;font-size:13px;color:var(--muted);font-weight:600}
+.quote cite::before{content:"— "}
 
 /* reviews + prices */
 .reviews{display:grid;gap:12px;margin-top:18px}
@@ -171,13 +172,14 @@ header.top img{width:46px;height:47px;border-radius:11px;mix-blend-mode:multiply
 .prices{margin-top:18px;background:var(--paper);border-radius:22px;padding:6px 16px}
 .price{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:13px 0;border-bottom:1px dashed var(--line)}
 .price:last-child{border:0}
+.twocol>div+div{margin-top:40px}
 .price b{font-size:14.5px}.price small{display:block;font-size:12px;color:var(--muted)}
 .price em{font-style:normal;font-family:"Lora",serif;font-size:22px;color:var(--orange-d);font-weight:700;white-space:nowrap}
 
 /* places */
 .places{display:grid;gap:12px;margin-top:18px}
 .place{background:var(--paper);border-radius:22px;padding:16px;display:grid;gap:6px}
-.place h3{font-size:21px}
+.place h3{font-size:19px}
 .place p{font-size:14px;color:var(--muted)}
 .place .act{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
 .place .act a{min-height:44px;font-size:13px;padding:0 14px}
@@ -202,13 +204,20 @@ footer p{font-size:13px;margin-top:6px;opacity:.9}
  .hero .sub{font-size:20px;max-width:330px}
  .chooser{margin-top:22px}
  .bar{display:none}
- .block h2{font-size:36px}
+ .block h2{font-size:30px}
+ .kicker{font-size:14px}
+ .quote{padding:28px 34px 26px}
+ .quote p{font-size:22px}
+ .group h3{font-size:24px}
+ .place h3{font-size:21px}
+ .fact b{font-size:20px}
  .how{grid-template-columns:repeat(3,1fr)}
  .group{grid-template-columns:1.2fr 1fr}
  .about{grid-template-columns:420px 1fr;align-items:start;gap:34px}
  .reviews{grid-template-columns:1fr 1fr}
  .places{grid-template-columns:repeat(3,1fr)}
  .twocol{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+ .twocol>div+div{margin-top:0}
  footer{padding-bottom:30px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#intro{display:none}.hero h1 em path,.block h2 .u path{stroke-dashoffset:0}}
@@ -392,7 +401,7 @@ footer p{font-size:13px;margin-top:6px;opacity:.9}
       <p>Ние страдаме не от събитията, а от техните интерпретации.</p>
       <cite>Арон Бек</cite>
     </blockquote>
-    <div class="kicker" style="margin-top:36px">Къде да ме намерите</div>
+    <div class="kicker" style="margin-top:40px">Къде да ме намерите</div>
     <h2>Два кабинета <span class="u">и онлайн<svg viewBox="0 0 200 10" preserveAspectRatio="none" aria-hidden="true"><path d="M3 7 C50 2 120 3 197 5" stroke="#e0893c" stroke-width="4" fill="none" stroke-linecap="round" opacity=".55"/></svg></span></h2>
     <div class="places">
       <div class="place"><h3>Перник</h3><p>ул. „Райко Даскалов“ 4А<br>вход откъм ул. „Найчо Цанов“, ет. 2, офис 2</p>
